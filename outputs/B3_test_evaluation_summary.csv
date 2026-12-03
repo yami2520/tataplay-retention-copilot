@@ -1,0 +1,8 @@
+metric,value
+TN,290.0
+FP,87.0
+FN,26.0
+TP,77.0
+Accuracy,0.7645833333333333
+Churn Recall,0.7475728155339806
+Test Business Cost,57300.0
